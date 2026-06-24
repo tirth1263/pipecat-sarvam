@@ -1,0 +1,14 @@
+[project]
+name = "pipecat-sarvam"
+version = "0.1.0"
+description = "A minimal real-time voice assistant using Pipecat, Sarvam STT/TTS, and Nebius Token Factory."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "loguru>=0.7.2",
+    "pipecat-ai[daily,nebius,runner,sarvam,webrtc]>=0.0.105",
+    "python-dotenv>=1.0.1",
+]
+
+[tool.uv]
+package = false
